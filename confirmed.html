@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>You're In | LP Insurance Solutions</title>
+<meta name="description" content="Your seat in the Medicare class is saved.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B4FD0">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600..900;1,700..900&family=Figtree:wght@400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body data-v="a">
+<main>
+<section class="in-top"><div class="wrap"><img class="logo" src="assets/logo-white.svg" width="1990" height="736" alt="LP Insurance Solutions">
+ <h1><span data-hello>You're in.</span> <em>Your seat is saved.</em></h1>
+ <div class="emb"><svg class="mid" viewBox="0 0 640 736" aria-hidden="true"><path class="s1" d="M0 0H640V474L320 736L0 474Z"/><path class="s2" d="M22 22H618V463.500L320 707.500L22 463.500Z"/></svg><div class="tile" data-dated hidden><span data-day>Wednesday</span><b data-num></b><small><span data-mon></span>, <span data-time></span></small></div></div>
+ <p class="sub">Luke goes live <b><span data-day>Wednesday</span> at <span data-time>7 PM EST</span></b>. Your link comes by text and email that day. Add it to your calendar now so nothing else lands on it.</p>
+ <div class="cal" data-cal hidden><a class="btn" data-gcal target="_blank" rel="noopener">Add To Google Calendar</a><a class="btn alt" data-ics download="medicare-class.ics">Add To Apple Or Outlook</a></div>
+</div></section>
+<section class="pad"><div class="wrap two">
+ <div class="stack"><h2>Three things to do before <span data-day>Wednesday</span></h2>
+ <ol class="do"><li><h3>Find your Part B start date</h3><p>Your six months are built around it. Not signed up yet? Write down the month you turn 65, or the day your job coverage ends.</p></li><li><h3>List your doctors and prescriptions</h3><p>Keep the list next to you. You'll use it to check any plan you look at.</p></li><li><h3>Tell your spouse</h3><p>They get six months of their own.</p></li></ol></div>
+ <div class="pic"><img src="assets/walk.webp" width="1067" height="1067" alt="A couple laughing together on a walk outside"></div>
+</div></section></main><footer><div class="wrap"><img src="assets/logo.svg" width="1990" height="736" alt="LP Insurance Solutions" loading="lazy"><div>
+<p>LP Insurance Solutions is a private insurance agency. It is not connected with or endorsed by the U.S. government or the federal Medicare program. This class is an educational event. No specific plans or plan benefits are presented.</p>
+<p data-tpmo hidden></p><p data-legal hidden></p>
+<p>&copy; <span data-year>2027</span> LP Insurance Solutions. All rights reserved.</p></div></div></footer>
+
+<script src="config.js?v=1"></script>
+<script>
+LPC.init();
+(function(){var d=document,s={};try{s=JSON.parse(sessionStorage.getItem('lp_seat')||'{}')}catch(e){}
+var n=(s.first_name||'').trim().split(' ')[0];if(n)d.querySelector('[data-hello]').textContent="You're in, "+n.charAt(0).toUpperCase()+n.slice(1)+'.';
+var e=LPC.next();if(!e)return;var z=function(x){return x.toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'')},end=new Date(+e+LPC.LENGTH_MIN*6e4),t='New to Medicare class with Luke Pisani',det='Live online with Luke Pisani, LP Insurance Solutions.'+(LPC.JOIN_URL?' Join: '+LPC.JOIN_URL:' Your link comes by text and email on the day of the class.');
+d.querySelector('[data-gcal]').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(t)+'&dates='+z(e)+'/'+z(end)+'&details='+encodeURIComponent(det);
+d.querySelector('[data-ics]').href='data:text/calendar;charset=utf-8,'+encodeURIComponent(['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//LP Insurance Solutions//Class//EN','BEGIN:VEVENT','UID:lp-'+z(e)+'@lp','DTSTAMP:'+z(new Date()),'DTSTART:'+z(e),'DTEND:'+z(end),'SUMMARY:'+t,'DESCRIPTION:'+det.replace(/,/g,'\\,'),'BEGIN:VALARM','TRIGGER:-PT15M','ACTION:DISPLAY','DESCRIPTION:Class starts in 15 minutes','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n'));
+d.querySelector('[data-cal]').hidden=false})();
+</script></body></html>
